@@ -20,3 +20,5 @@ docs/
 !.env.example
 .DS_Store
 zkout/
+broadcast/
+lib/
